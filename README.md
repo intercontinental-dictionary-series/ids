@@ -29,14 +29,14 @@ Conceptlists in Concepticon:
 
 - **Varieties:** 319 (linked to 270 different Glottocodes)
 - **Concepts:** 1,310 (linked to 1,308 different Concepticon concept sets)
-- **Lexemes:** 437,902
+- **Lexemes:** 437,900
 - **Sources:** 85
 - **Synonymy:** 1.28
 
 ## Possible Improvements:
 
 - Languages missing glottocodes: 5/319 (1.57%%)
-- Entries missing sources: 352262/437902 (80.44%%)
+- Entries missing sources: 352262/437900 (80.44%%)
 
 
 # Contributors

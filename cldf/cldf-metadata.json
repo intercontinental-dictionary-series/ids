@@ -15,7 +15,7 @@
         {
             "rdf:about": "https://github.com/intercontinental-dictionary-series/ids",
             "rdf:type": "prov:Entity",
-            "dc:created": "v4.4-1-gbf6c9f8",
+            "dc:created": "v4.4-2-g616c80a",
             "dc:title": "Repository"
         },
         {
@@ -57,7 +57,7 @@
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#FormTable",
             "dc:description": "IDSLexeme(ID: str, Form: str, Value: str, Language_ID: str, Parameter_ID: str, Local_ID: Optional[str] = None, Segments: list[str] = <factory>, Graphemes: Optional[list[str]] = None, Profile: Optional[str] = None, Source: list[str] = <factory>, Comment: Optional[str] = None, Cognacy: Optional[str] = None, Loan: Optional[bool] = None, Transcriptions: Optional[str] = None, AlternativeValues: Optional[str] = None)",
-            "dc:extent": 437902,
+            "dc:extent": 437900,
             "tableSchema": {
                 "columns": [
                     {

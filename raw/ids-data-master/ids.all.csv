@@ -208058,7 +208058,7 @@ entry_id,chap_id,lg_id,data_1,data_2,data_3,data_4,data_5,comment
 101,13,260,,NULL,NULL,NULL,NULL,'Eleven' is taraki wũyahũy taraki rančahũ.
 102,13,260,darahũy wũyahũ rančahũ,NULL,NULL,NULL,NULL,
 103,13,260,,NULL,NULL,NULL,NULL,'Fifteen' is taraki wũyahũy tadahyo rančahũ.
-104,13,260,d/narahũy wũyahũy,NULL,NULL,NULL,NULL,
+104,13,260,darahũy wũyahũy,NULL,NULL,NULL,NULL,
 105,13,260,pača; taraki pača,NULL,NULL,NULL,NULL,
 106,13,260,taraki waranka,NULL,NULL,NULL,NULL,
 107,13,260,saranu; suranu,NULL,NULL,NULL,NULL,
@@ -208078,7 +208078,7 @@ entry_id,chap_id,lg_id,data_1,data_2,data_3,data_4,data_5,comment
 350,13,260,tamitya,NULL,NULL,NULL,NULL,
 360,13,260,darahũhyũ,NULL,NULL,NULL,NULL,
 370,13,260,,NULL,NULL,NULL,NULL,
-380,13,260,d/narahũhyũ,NULL,NULL,NULL,NULL,
+380,13,260,darahũhyũ,NULL,NULL,NULL,NULL,
 420,13,260,mumurĩ-hũ,NULL,NULL,NULL,NULL,
 440,13,260,mumurĩ-hũ,NULL,NULL,NULL,NULL,
 110,14,260,runda; hũnda,NULL,NULL,NULL,NULL,
