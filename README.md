@@ -27,7 +27,7 @@ Conceptlists in Concepticon:
 ![Concepticon: 100%](etc/badge_concepts.svg)
 ![Source: 20%](etc/badge_sources.svg)
 
-- **Varieties:** 319 (linked to 269 different Glottocodes)
+- **Varieties:** 319 (linked to 270 different Glottocodes)
 - **Concepts:** 1,310 (linked to 1,308 different Concepticon concept sets)
 - **Lexemes:** 437,902
 - **Sources:** 85

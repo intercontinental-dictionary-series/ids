@@ -11,7 +11,6 @@ colorama==0.4.6
 colorlog==6.12.0
 csvw==4.1.0
 gitdb==4.0.12
-greenlet==3.5.6
 idna==3.20
 idspy==1.0.0
 iniconfig==2.3.1
@@ -48,7 +47,7 @@ segments==2.4.0
 simplepybtex==0.1.0
 six==1.17.0
 smmap==5.0.3
-SQLAlchemy==1.4.54
+SQLAlchemy==2.1.10
 termcolor==3.3.0
 tqdm==4.70.1
 typing_extensions==4.16.0

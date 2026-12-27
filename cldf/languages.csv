@@ -7,7 +7,7 @@ ID,Name,Glottocode,Glottolog_Name,ISO639P3code,Macroarea,Latitude,Longitude,Fami
 31,Avar (Karakh dialect),kara1473,Karax,ava,Eurasia,,,Nakh-Daghestanian,Madzhid Khalilov,Stefan Lange,,CyrillTrans;Phonemic,Avar;Karakh;Karax,2014-01-24
 32,Andi,andi1255,Andi,ani,Eurasia,42.8078,46.2919,Nakh-Daghestanian,Madzhid Khalilov,Stefan Lange,,CyrillTrans;Phonemic,Andii;Andiy;Qwannab,2014-01-24
 33,Akhvakh (Northern dialect),akhv1239,Northern Akhvakh,akv,Eurasia,42.4003,46.3037,Nakh-Daghestanian,Madzhid Khalilov,Stefan Lange,,CyrillTrans;Phonemic,Akhvakh;Axvax;Northern,2014-01-23
-34,Akhvakh (Southern dialect),akhv1239,Northern Akhvakh,akv,Eurasia,42.4003,46.3037,Nakh-Daghestanian,Madzhid Khalilov,Stefan Lange,,CyrillTrans;Phonemic,Akhvakh;Axvax;Southern,2014-01-23
+34,Akhvakh (Southern dialect),sout3319,Southern Akhvakh,akv,Eurasia,42.42242,46.45051,Nakh-Daghestanian,Madzhid Khalilov,Stefan Lange,,CyrillTrans;Phonemic,Akhvakh;Axvax;Southern,2014-01-23
 35,Bagvalal,bagv1239,Bagvalal,kva,Eurasia,42.3966,46.1041,Nakh-Daghestanian,Madzhid Khalilov,Stefan Lange,,CyrillTrans;Phonemic,Bagulal;Bagvalin;Bagwalal;Barbalin;Kvanada;Kvanadin,2014-01-24
 37,Botlikh,botl1242,Botlikh,bph,Eurasia,42.665,46.22,Nakh-Daghestanian,Madzhid Khalilov,Stefan Lange,,CyrillTrans;Phonemic,Botlix,2014-01-24
 38,Godoberi,ghod1238,Godoberi,gdo,Eurasia,42.7428,46.2252,Nakh-Daghestanian,Madzhid Khalilov,Stefan Lange,,CyrillTrans;Phonemic,Ghodoberi;Ghodoberin;Godoberin,2014-01-25
@@ -44,7 +44,7 @@ ID,Name,Glottocode,Glottolog_Name,ISO639P3code,Macroarea,Latitude,Longitude,Fami
 81,Avar (Kusur dialect),avar1256,Avar,ava,Eurasia,41.7047,46.558,Nakh-Daghestanian,Madzhid Khalilov,Stefan Lange,,CyrillTrans;Phonemic,Avar;Kusur,2014-01-24
 107,Avar,avar1256,Avar,ava,Eurasia,41.7047,46.558,Nakh-Daghestanian,Madzhid Khalilov,Claudia Schmidt;Hagen Jung;Stefan Lange,,CyrillTrans;Phonemic,Avaro;Dagestani,2014-01-24
 126,Erzya Mordvin,erzy1239,Erzya,myv,Eurasia,52.8548,45.3901,Uralic,Olga Erina,Piret Klesment,,Phonemic,Eriza;Eryza;Erza;Mordvin;Mordvin-Erzya,2007-09-27
-127,Estonian,esto1258,Estonian,est,Eurasia,58.55,25.82,Uralic,Margit Kuusk;Ago Künnap;Leon Cosgrove,Leon Cosgrove;Iris Audova,,Phonemic;StandOrth,Eesti;Viro,2026-10-08
+127,Estonian,esto1258,Estonian,est,Eurasia,58.55,25.82,Uralic,Margit Kuusk;Ago Künnap;Leon Cosgrove,Leon Cosgrove;Iris Audova,,Phonemic;StandOrth,Eesti;Viro,2026-12-27
 128,Finnish,finn1318,Finnish,fin,Eurasia,64.7628,25.5577,Uralic,Margit Kuusk,Piret Klesment,Anja  Pihlajaniemi,Phonemic,Suomea;Suomi,2007-09-27
 131,Hungarian,hung1274,Hungarian,hun,Eurasia,46.9068585714,19.6555271429,Uralic,Péter Pomozi;Sirje Volmre,Iris Audova,,Standard;Phonemic,Magyar,2007-09-27
 135,Khanty,khan1273,Kazym-Berezover-Suryskarer Khanty,kca,Eurasia,62.4308,66.1218,Uralic,Nataliya Kochkareva;Nina Lyskova,Piret Klesment,,Phonemic,Hanty;Khanti;Obdorski;Ostjak;Ostyak;Xanty,2007-09-27
@@ -107,7 +107,7 @@ ID,Name,Glottocode,Glottolog_Name,ISO639P3code,Macroarea,Latitude,Longitude,Fami
 211,Sanskrit,sans1269,Sanskrit,san,Eurasia,20.0,77.0,Indo-European,James A. Santucci,James A. Santucci,,LatinTrans,saṃskṛtam;संस्कृतम्,2007-09-27
 212,Romani,vlax1238,Vlax Romani,rmy,Eurasia,46.09,18.16,Indo-European,Donald Kenrick,Mackayla D. Infante-Wong,,Phonemic,Romany;Tsigene;Vlax;rromani ćhib,2007-09-27
 213,Avestan,aves1237,Avestan,ave,Eurasia,34.217,62.112,Indo-European,Mary Ritchie Key,Mary Ritchie Key,,Phonemic,Avesta;Pazend,2007-09-27
-214,Persian,west2369,Western Farsi,pes,Eurasia,32.9,53.3,Indo-European,John R. Perry,Mary Ritchie Key,Herbert H. Paper,Phonemic,Farsi,2007-09-27
+214,Persian,west2369,Iranian Persian,pes,Eurasia,32.9,53.3,Indo-European,John R. Perry,Mary Ritchie Key,Herbert H. Paper,Phonemic,Farsi,2007-09-27
 215,Ancient Aramaic,olda1245,Old Aramaic-Sam'alian,oar,Eurasia,32.84,37.0,Afro-Asiatic,Stephen A. Kaufman,Stephen A. Kaufman,Comprehensive Aramaic Lexicon data files,Phonemic,Aramaic (Ancient),2007-10-25
 216,Elamite,elam1244,Elamite,elx,Eurasia,31.1833,48.2333,Elamite,Václav Blazek,Mary Ritchie Key,,Phonemic,,2007-10-25
 217,Negerhollands,nege1244,Virgin Islands Dutch Creole,dcr,North America,18.3416,-64.8922,Indo-European,Robin Sabino,Robin Sabino,Mrs. Alice Stevens,Phonemic,Dutch Creole,2007-10-25
